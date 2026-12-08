@@ -37,6 +37,7 @@
 | Проект | Описание | Технологии |
 |--------|----------|------------|
 | [Сайт "Вязаные игрушки" (в работе)](https://github.com/CorkaA/) | Самописный сайт для демонстрации моих вязаных изделий. | HTML5, CSS3, JavaScript (ES6, Fetch API), JSON, npoint.io, pen.dev (design) |
+| [Страничка "Йога туры"](https://github.com/CorkaA/content-manager_test) ([демо](https://corkaa.github.io/content-manager_test/))| Форматирование готового контента и вёрстка | HTML5, CSS3 |
 | [Сервис прогноза погоды](https://github.com/CorkaA/weather-app) ([демо](https://corkaa.github.io/weather-app/))| Вёрстка главного экрана погодного приложения: хедер с поиском, блок текущей погоды и сетка карточек прогноза. Реализованы состояния поля поиска. |  HTML5, CSS3 (БЭМ, Flexbox, Grid), JavaScript (ES6, DOM), Figma |
 | [Блок "Карточка товара"](https://github.com/CorkaA/teaboom) ([демо](https://corkaa.github.io/teaboom/))| Редизайн и вёрстка блока карточки товара для Teaboom.ru. | HTML5, CSS3, JavaScript (ES6, Fetch API), JSON, pen.dev (design) |
 | [Состояние инфраструктуры](https://github.com/CorkaA/state-of-infrastructure) | Веб-приложение для мониторинга инфраструктуры предприятия: макет, адаптивная верстка, вывод графиков по REST API. | HTML, CSS, JS, React, REST API, Figma |
